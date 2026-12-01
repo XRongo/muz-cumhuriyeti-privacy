@@ -1,1 +1,0 @@
-# muz-cumhuriyeti-privacy
